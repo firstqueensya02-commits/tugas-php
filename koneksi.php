@@ -1,11 +1,12 @@
 <?php
-define("HOST_NAME", "localhost");
-define("USER_NAME", "root");
-define("PASSWORD", "");
-define("DATABASE_NAME", "crud");
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root');
+define('DB_PASS', '');
+define('DB_NAME', 'db_sekolah');
 
-$koneksi = mysqli_connect(HOST_NAME, USER_NAME, PASSWORD, DATABASE_NAME);
+$koneksi = mysqli_connect(DB_HOST, DB_USER, DB_PASS, DB_NAME);
 
 if (!$koneksi) {
-    die("Koneksi gagal: " . mysqli_connect_error());
+    die("Koneksi database gagal: " . mysqli_connect_error());
 }
+?>
